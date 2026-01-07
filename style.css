@@ -1,0 +1,30 @@
+body {
+  background-color: #1F1F28;
+  color: #DCD7BA;
+  font-family: sans-serif;
+}
+
+nav {
+  background-color: #16161D;
+  padding: 1em;
+  margin-bottom: 1em;
+}
+
+nav a {
+  color: #7E9CD8;
+  text-decoration: none;
+  margin-right: 1em;
+}
+
+.bar {
+  fill: #7E9CD8;
+}
+
+.axis path,
+.axis line {
+  stroke: #54546D;
+}
+
+.axis text {
+  fill: #C8C093;
+}
