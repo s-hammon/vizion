@@ -1,0 +1,33 @@
+<button hx-get="/show-button" hx-target="#chart-wrapper" hx-swap="innerHTML">
+  Hide Bar Chart
+</button>
+
+<div>
+  <label for="y-axis-filter">Filter Y-Axis (Max Value):</label>
+  <input
+    type="range"
+    id="y-axis-filter"
+    name="y-axis-filter"
+    min="0"
+    max="100"
+    value="100"
+  />
+  <span id="filter-value">100</span>
+</div>
+
+<svg id="interactive-chart" width="600" height="400">
+  {{range .}}
+  <rect
+    class="bar"
+    y="{{.Y}}"
+    width="{{.Width}}"
+    height="{{.Height}}"
+    x="{{.X}}"
+    data-value="{{.Value}}"
+  ></rect>
+  {{end}}
+</svg>
+
+<script>
+  initChart();
+</script>
